@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Jilin Luvina</h1>
+        <p>Web Developer | Designer | Creator</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hi, I'm Jilin Luvina! I build responsive websites and beautiful user interfaces.<br>
+                I love coding, coffee, and creative problem solving.
+            </p>
+        </section>
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="projects">
+                <div class="project-card" onclick="showDetails('project1')">
+                    <h3>Project One</h3>
+                    <p>Responsive Landing Page</p>
+                </div>
+                <div class="project-card" onclick="showDetails('project2')">
+                    <h3>Project Two</h3>
+                    <p>JavaScript Game</p>
+                </div>
+                <div class="project-card" onclick="showDetails('project3')">
+                    <h3>Project Three</h3>
+                    <p>Portfolio Website</p>
+                </div>
+            </div>
+            <div id="project-details" class="hidden"></div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <div id="form-message"></div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Jilin Luvina 
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
